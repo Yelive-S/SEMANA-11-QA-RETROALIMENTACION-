@@ -1,0 +1,7 @@
+REEMPLAZAR: este archivo es un placeholder. Guarda aquí la captura del registro válido con el nombre 02_registro_valido.png.
+
+Instrucciones:
+1. Completa el formulario con datos válidos (ej. Ana Pérez, teléfono 3001234567, edad 16, asistencia 80, actividades 3, taller huerta).
+2. Envía el formulario y verifica que la tabla muestre el nuevo registro.
+3. Toma la captura y guárdala como `02_registro_valido.png` en esta carpeta.
+4. Borra o reemplaza este archivo placeholder cuando subas la evidencia real.

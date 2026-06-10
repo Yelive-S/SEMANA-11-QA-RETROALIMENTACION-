@@ -1,0 +1,5 @@
+consola_inicial.png
+registro_valido.png
+error_telefono.png
+tests_resultado.png
+evidencia_correccion.txt

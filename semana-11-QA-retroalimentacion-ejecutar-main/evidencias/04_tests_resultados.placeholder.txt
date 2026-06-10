@@ -1,0 +1,7 @@
+REEMPLAZAR: este archivo es un placeholder. Guarda aquí la captura de resultados de tests con el nombre 04_tests_resultados.png.
+
+Instrucciones:
+1. Abre `proyecto_a_revisar/tests.html` en el navegador.
+2. Verifica el resultado de las pruebas automáticas.
+3. Toma la captura y guárdala como `04_tests_resultados.png` en esta carpeta.
+4. Borra o reemplaza este archivo placeholder cuando subas la evidencia real.

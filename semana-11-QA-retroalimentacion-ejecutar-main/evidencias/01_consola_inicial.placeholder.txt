@@ -1,0 +1,7 @@
+REEMPLAZAR: este archivo es un placeholder. Guarda aquí la captura de la consola con el nombre 01_consola_inicial.png.
+
+Instrucciones:
+1. Abre `proyecto_a_revisar/index.html` en el navegador.
+2. Abre la consola (F12) y reproduce el error original.
+3. Toma la captura y guárdala como `01_consola_inicial.png` en esta carpeta.
+4. Borra o reemplaza este archivo placeholder cuando subas la evidencia real.

@@ -1,0 +1,7 @@
+REEMPLAZAR: este archivo es un placeholder. Guarda aquí la captura del mensaje de validación inválida con el nombre 03_validacion_invalida.png.
+
+Instrucciones:
+1. Completa el formulario con datos inválidos, por ejemplo teléfono `123` o edad `81`.
+2. Envía el formulario y verifica que aparezca el mensaje de error.
+3. Toma la captura y guárdala como `03_validacion_invalida.png` en esta carpeta.
+4. Borra o reemplaza este archivo placeholder cuando subas la evidencia real.
